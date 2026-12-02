@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-11-30T19:23:55.389994+00:00",
+  "checkedAt": "2026-12-02T02:49:16.568976+00:00",
   "sources": [
     {
       "id": "cloudflare",
       "name": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T19:23:55.389994+00:00"
+      "lastSuccessAt": "2026-12-02T02:49:16.568976+00:00"
     },
     {
       "id": "github",
       "name": "GitHub Blog",
       "url": "https://github.blog/feed/",
-      "status": "ok",
+      "status": "cached",
       "lastSuccessAt": "2026-11-30T19:23:55.389994+00:00"
     },
     {
@@ -20,10 +20,19 @@
       "name": "MDN Web Docs",
       "url": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T19:23:55.389994+00:00"
+      "lastSuccessAt": "2026-12-02T02:49:16.568976+00:00"
     }
   ],
   "articles": [
+    {
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "publishedAt": "2026-12-01T01:04:14+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
     {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
@@ -136,15 +145,6 @@
       "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
       "url": "https://blog.cloudflare.com/open-clairic/",
       "publishedAt": "2026-11-18T22:00:00+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
-    },
-    {
-      "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-      "url": "https://blog.cloudflare.com/java4shell-waf-protection/",
-      "publishedAt": "2026-11-18T14:52:10+00:00",
       "source": "Cloudflare Blog",
       "sourceId": "cloudflare",
       "category": "Cloud & sécurité",
