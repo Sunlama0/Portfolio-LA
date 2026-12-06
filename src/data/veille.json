@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-05T15:43:12.729649+00:00",
+  "checkedAt": "2026-12-06T15:44:42.800919+00:00",
   "sources": [
     {
       "id": "cloudflare",
       "name": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:43:12.729649+00:00"
+      "lastSuccessAt": "2026-12-06T15:44:42.800919+00:00"
     },
     {
       "id": "github",
@@ -20,7 +20,7 @@
       "name": "MDN Web Docs",
       "url": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:43:12.729649+00:00"
+      "lastSuccessAt": "2026-12-06T15:44:42.800919+00:00"
     }
   ],
   "articles": [
