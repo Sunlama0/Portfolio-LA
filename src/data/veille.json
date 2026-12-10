@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-09T21:12:55.082804+00:00",
+  "checkedAt": "2026-12-10T22:57:06.930196+00:00",
   "sources": [
     {
       "id": "cloudflare",
       "name": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T21:12:55.082804+00:00"
+      "lastSuccessAt": "2026-12-10T22:57:06.930196+00:00"
     },
     {
       "id": "github",
@@ -20,10 +20,37 @@
       "name": "MDN Web Docs",
       "url": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T21:12:55.082804+00:00"
+      "lastSuccessAt": "2026-12-10T22:57:06.930196+00:00"
     }
   ],
   "articles": [
+    {
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "publishedAt": "2026-12-10T14:02:57+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
+    {
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "publishedAt": "2026-12-10T14:00:00+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
+    {
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "publishedAt": "2026-12-10T10:00:00+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
     {
       "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
       "url": "https://blog.cloudflare.com/new-security-audit-skill/",
@@ -70,24 +97,6 @@
       "context": "Infrastructure, performance du Web et sécurité des applications."
     },
     {
-      "title": "Varlock is joining Cloudflare",
-      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-      "publishedAt": "2026-12-02T14:00:00+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
-    },
-    {
-      "title": "Post-quantum cryptography is still safe",
-      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-      "publishedAt": "2026-12-01T01:04:14+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
-    },
-    {
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "publishedAt": "2026-11-30T17:30:00+00:00",
@@ -122,15 +131,6 @@
       "sourceId": "github",
       "category": "Outils & IA",
       "context": "Outils de développement, collaboration et intelligence artificielle."
-    },
-    {
-      "title": "Introducing Search for Agents",
-      "url": "https://blog.cloudflare.com/search-for-agents/",
-      "publishedAt": "2026-11-25T14:00:00+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
     },
     {
       "title": "These are the gifts developers will actually want",
