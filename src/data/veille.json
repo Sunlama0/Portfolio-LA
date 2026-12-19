@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-18T12:54:51.167502+00:00",
+  "checkedAt": "2026-12-19T12:22:30.882769+00:00",
   "sources": [
     {
       "id": "cloudflare",
       "name": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T12:54:51.167502+00:00"
+      "lastSuccessAt": "2026-12-19T12:22:30.882769+00:00"
     },
     {
       "id": "github",
@@ -20,10 +20,19 @@
       "name": "MDN Web Docs",
       "url": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T12:54:51.167502+00:00"
+      "lastSuccessAt": "2026-12-19T12:22:30.882769+00:00"
     }
   ],
   "articles": [
+    {
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "publishedAt": "2026-12-18T16:45:08+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
     {
       "title": "A year in milliseconds: 2026 Radar Year in Review",
       "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
@@ -82,15 +91,6 @@
       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
       "url": "https://blog.cloudflare.com/open-sourcing-infire/",
       "publishedAt": "2026-12-11T14:00:00+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
-    },
-    {
-      "title": "What we learned from scaling Git to 40 million repos in 3 months",
-      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "publishedAt": "2026-12-10T14:02:57+00:00",
       "source": "Cloudflare Blog",
       "sourceId": "cloudflare",
       "category": "Cloud & sécurité",
