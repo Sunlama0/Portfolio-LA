@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-22T14:13:31.733441+00:00",
+  "checkedAt": "2026-12-23T13:56:45.729185+00:00",
   "sources": [
     {
       "id": "cloudflare",
       "name": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T14:13:31.733441+00:00"
+      "lastSuccessAt": "2026-12-23T13:56:45.729185+00:00"
     },
     {
       "id": "github",
@@ -20,10 +20,37 @@
       "name": "MDN Web Docs",
       "url": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T14:13:31.733441+00:00"
+      "lastSuccessAt": "2026-12-23T13:56:45.729185+00:00"
     }
   ],
   "articles": [
+    {
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "publishedAt": "2026-12-22T20:50:57+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
+    {
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "publishedAt": "2026-12-22T18:28:16+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
+    {
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "publishedAt": "2026-12-22T17:10:18+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
     {
       "title": "Introducing global rate limiting",
       "url": "https://blog.cloudflare.com/global-rate-limiting/",
@@ -64,33 +91,6 @@
       "title": "So much crawling goes to waste. We looked at how to make it smarter.",
       "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "publishedAt": "2026-12-16T14:00:00+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
-    },
-    {
-      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-      "publishedAt": "2026-12-14T17:16:25+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
-    },
-    {
-      "title": "Programmable Flow Protection is now generally available",
-      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-      "publishedAt": "2026-12-14T14:00:00+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
-    },
-    {
-      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-      "url": "https://blog.cloudflare.com/pq-your-domain/",
-      "publishedAt": "2026-12-11T15:59:41+00:00",
       "source": "Cloudflare Blog",
       "sourceId": "cloudflare",
       "category": "Cloud & sécurité",
