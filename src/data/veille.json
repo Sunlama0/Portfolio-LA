@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-23T13:56:45.729185+00:00",
+  "checkedAt": "2026-12-24T13:59:47.774722+00:00",
   "sources": [
     {
       "id": "cloudflare",
       "name": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T13:56:45.729185+00:00"
+      "lastSuccessAt": "2026-12-24T13:59:47.774722+00:00"
     },
     {
       "id": "github",
@@ -20,10 +20,19 @@
       "name": "MDN Web Docs",
       "url": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T13:56:45.729185+00:00"
+      "lastSuccessAt": "2026-12-24T13:59:47.774722+00:00"
     }
   ],
   "articles": [
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "publishedAt": "2026-12-23T20:11:04+00:00",
+      "source": "Cloudflare Blog",
+      "sourceId": "cloudflare",
+      "category": "Cloud & sécurité",
+      "context": "Infrastructure, performance du Web et sécurité des applications."
+    },
     {
       "title": "Introducing Autonomous WAF: The attack is in the pattern",
       "url": "https://blog.cloudflare.com/autonomous-waf/",
@@ -81,15 +90,6 @@
     {
       "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
       "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "source": "Cloudflare Blog",
-      "sourceId": "cloudflare",
-      "category": "Cloud & sécurité",
-      "context": "Infrastructure, performance du Web et sécurité des applications."
-    },
-    {
-      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "publishedAt": "2026-12-16T14:00:00+00:00",
       "source": "Cloudflare Blog",
       "sourceId": "cloudflare",
